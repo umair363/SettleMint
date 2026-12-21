@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@settlemint/shared": "*",
-    "use-intl": "^4.15.1",
+    "use-intl": "^4.16.2",
     "uuidv7": "^1.2.1"
   },
   "peerDependencies": {
